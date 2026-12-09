@@ -28,5 +28,5 @@ const body = document.body;
 themeToggle.addEventListener('click', () => {
     body.classList.toggle('neon-theme');
     const isNeon = body.classList.contains('neon-theme');
-    themeToggle.textContent = isNeon ? 'Theme: Neon' : 'Theme: Dark';
+    themeToggle.textContent = isNeon ? 'Theme: Neon' : 'Theme: Light';
 });

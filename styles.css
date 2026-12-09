@@ -19,6 +19,8 @@ body {
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
+    padding: 0 10px;
     margin-top: 10rem;
 }
 
@@ -28,7 +30,8 @@ body {
     height: 100px;
     margin: 10px;
     border-radius: 12px;
-    border: none;
+    border: 2px solid transparent;
+    box-sizing: border-box;
     background: var(--btn-bg);
     color: var(--text-color);
     font-size: 18px;
@@ -87,4 +90,16 @@ body {
     border-radius: 5px;
     cursor: pointer;
     font-family: sans-serif;
+}
+
+@media (max-width: 600px) {
+    .keys {
+        margin-top: 3rem;
+    }
+
+    .drum {
+        width: 80px;
+        height: 80px;
+        font-size: 16px;
+    }
 }
