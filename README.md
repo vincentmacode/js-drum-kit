@@ -39,7 +39,7 @@ A browser drum kit with nine pads. Play it with your keyboard or by clicking the
 - **Nine drum samples:** clap, hi-hat, kick, open hat, snare, ride and three toms.
 - **Instant retrigger:** pressing a pad again restarts its sample from the beginning, so fast rolls stay tight.
 - **Visual feedback:** pads scale up and glow while they play, and press in when you click them.
-- **Two themes:** switch between **Light** (the default) and **Neon** with one button. Both are built on CSS custom properties.
+- **Two themes:** switch between **Light** (the default) and **Neon** (dark) with one button. Both are built on CSS custom properties. The dark Neon theme was contributed by [@Siddhartha-singh01](https://github.com/Siddhartha-singh01).
 - **Responsive layout:** pads wrap onto new rows and shrink on small screens, giving a 3×3 grid on phones.
 - **Zero dependencies:** three static files and a folder of MP3s. It runs anywhere that can serve HTML.
 
@@ -94,7 +94,7 @@ You can also open `index.html` directly in your browser.
 Open the [live demo](https://working-drum-kit.netlify.app/), or run it locally (see [Getting started](#getting-started)). Then:
 
 1. Press `A` `S` `D` `F` `G` `H` `J` `K` `L`, or click the pads.
-2. Use the **Theme** button in the top-left corner to switch between Light and Neon.
+2. Use the **Theme** button in the top-left corner to switch between Light and Neon (dark).
 
 ## Project structure
 
@@ -128,7 +128,7 @@ It finds the matching `<audio>` element, resets `currentTime` to `0` so repeated
 
 **Animation cleanup.** `.playing` scales the pad up and adds a glowing border. When the `transform` transition finishes, a `transitionend` listener removes the class, so the pad settles back.
 
-**Theming.** All colours are CSS custom properties defined on `:root`. The Neon theme is a `body.neon-theme` class that overrides those variables. The theme button toggles the class and updates its own label.
+**Theming.** All colours are CSS custom properties defined on `:root`. The dark Neon theme is a `body.neon-theme` class that overrides those variables. The theme button toggles the class and updates its own label.
 
 ## Customisation
 
@@ -201,7 +201,7 @@ Please keep the project dependency-free, and test your change in at least one Ch
 ## Acknowledgements
 
 - The project is based on the classic **Drum Kit** exercise from Wes Bos's [JavaScript30](https://javascript30.com/) course.
-- [@Siddhartha-singh01](https://github.com/Siddhartha-singh01) contributed the Neon theme, the glow effects and click support.
+- [@Siddhartha-singh01](https://github.com/Siddhartha-singh01) designed the dark **Neon** theme and contributed the glow effects and click/tap support ([#4](https://github.com/vincentmacode/js-drum-kit/pull/4)).
 
 ## License
 
