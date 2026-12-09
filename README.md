@@ -7,10 +7,13 @@ A browser drum kit with nine pads. Play it with your keyboard or by clicking the
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![Live demo](https://img.shields.io/badge/demo-live-00C7B7?logo=netlify&logoColor=white)](https://working-drum-kit.netlify.app/)
 
-[Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
+[Live demo](https://working-drum-kit.netlify.app/) · [Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
 
-![JS Drum Kit with nine pads in the Light theme](docs/screenshot.png)
+**▶ [Try it live at working-drum-kit.netlify.app](https://working-drum-kit.netlify.app/)**. There's nothing to install: open the link and start playing.
+
+[![JS Drum Kit with nine pads in the Light theme](docs/screenshot.png)](https://working-drum-kit.netlify.app/)
 
 ---
 
@@ -88,6 +91,8 @@ You can also open `index.html` directly in your browser.
 
 ## Usage
 
+Open the [live demo](https://working-drum-kit.netlify.app/), or run it locally (see [Getting started](#getting-started)). Then:
+
 1. Press `A` `S` `D` `F` `G` `H` `J` `K` `L`, or click the pads.
 2. Use the **Theme** button in the top-left corner to switch between Light and Neon.
 
@@ -153,9 +158,11 @@ Then toggle that class on `<body>` in `script.js`.
 
 ## Deployment
 
+The app is deployed on **Netlify** at <https://working-drum-kit.netlify.app/>.
+
 The site is fully static, so any static host works: GitHub Pages, Netlify, Vercel or Cloudflare Pages.
 
-**GitHub Pages:**
+**To host your own copy on GitHub Pages:**
 
 1. Open the repository's **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
